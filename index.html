@@ -141,21 +141,10 @@ button { touch-action: manipulation; }
 (function () {
   // The walk goes once around the house: front, west side, back, east side, then up above the front.
   var SHOTS = [
-    { f: "frontL",   side: "Front",      cap: "Front of the house, angled from the left" },
-    { f: "front",    side: "Front",      cap: "Front, straight on from the street" },
-    { f: "front34",  side: "Front",      cap: "Front, from the right" },
-    { f: "entry",    side: "Front",      cap: "Entry arch and front steps" },
-    { f: "c_door",   side: "Front",      cap: "Front door, close up" },
-    { f: "c_bay",    side: "Front",      cap: "Tower bay and brick" },
-    { f: "c_garage", side: "Front",      cap: "Garage doors, lanterns and path lights" },
-    { f: "palms",    side: "West side",  cap: "Palms at the corner of the west wing" },
-    { f: "westrow",  side: "West side",  cap: "West wall and the row of palms" },
-    { f: "d_west",   side: "West side",  cap: "West side, from above" },
+    { f: "frontL",   side: "Front",      cap: "Front of the house, from the left" },
+    { f: "front34",  side: "Front",      cap: "Front of the house, from the right" },
     { f: "backNW",   side: "Back",       cap: "Back of the house, from the lawn" },
-    { f: "back",     side: "Back",       cap: "Back of the house, straight on" },
-    { f: "c_porch",  side: "Back",       cap: "Back porch, close up" },
-    { f: "poolNE",   side: "Back",       cap: "Pool and back porch, from the east" },
-    { f: "d_east",   side: "East side",  cap: "East side, from above" },
+    { f: "poolNE",   side: "Back",       cap: "Back of the house with the pool, from the east" },
     { f: "d_front",  side: "From above", cap: "The whole house, from above the street" }
   ];
 
